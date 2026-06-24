@@ -1,0 +1,6 @@
+{
+  "name": "Live LeadGen Pro",
+  "description": "An AI-powered B2B lead generation tool that finds real businesses in any Indian location using Google Search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
